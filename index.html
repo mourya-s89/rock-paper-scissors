@@ -1,0 +1,65 @@
+<!-- "Create a simple HTML layout for a Rock Paper Scissors game with a scoreboard, round tracker, and buttons for each choice."
+"Add semantic elements and IDs for user score, computer score, round number, and result display." -->
+<!-- 
+"Write a function to randomly select Rock, Paper, or Scissors for the computer."
+"Implement game logic to compare user and computer choices and update scores accordingly."
+"Add a reset button that restores the game to its initial state."
+"Disable choice buttons after 5 rounds and display the final result." -->
+
+
+<!-- "Style a game container with a dark theme and glowing accents for scores and buttons."
+"Design hover effects for buttons and use emojis for visual flair."
+"Make the layout responsive and centered with flexbox." -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Rock Paper Scissors</h2>
+    <div class="scoreboard">
+      <div class="score-block">
+        <span>You</span>
+        <div class="score" id="user-score">0</div>
+      </div>
+      <div class="vs">vs</div>
+      <div class="score-block">
+        <span>Computer</span>
+        <div class="score" id="computer-score">0</div>
+      </div>
+    </div>
+    <div class="round" id="round">Round 1/5</div>
+    <div class="choices">
+      <button class="choice-btn" id="rock">
+        <span class="icon">🪨</span>
+        <span>Rock</span>
+      </button>
+      <button class="choice-btn" id="paper">
+        <span class="icon">📄</span>
+        <span>Paper</span>
+      </button>
+      <button class="choice-btn" id="scissors">
+        <span class="icon">✂️</span>
+        <span>Scissors</span>
+      </button>
+    </div>
+    <div class="selections">
+      <div>
+        <div class="label">Your choice</div>
+        <div class="selection" id="user-choice">?</div>
+      </div>
+      <div>
+        <div class="label">Computer's choice</div>
+        <div class="selection" id="computer-choice">?</div>
+      </div>
+    </div>
+    <div class="result" id="result">Make your choice!</div>
+    <button class="reset-btn" id="reset">🔄 Reset Game</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
